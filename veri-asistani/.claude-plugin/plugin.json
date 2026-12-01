@@ -1,0 +1,17 @@
+{
+  "name": "veri-asistani",
+  "description": "Türkçe veri analizi yardımcısı: SQL açıklama, veri temizleme, keşif raporu, mülakat koçluğu, KVKK kontrolü ve daha fazlası.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Baran Koçer"
+  },
+  "license": "MIT",
+  "keywords": [
+    "veri",
+    "sql",
+    "pandas",
+    "turkce",
+    "analiz",
+    "mulakat"
+  ]
+}

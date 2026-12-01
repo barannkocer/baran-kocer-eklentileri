@@ -1,0 +1,14 @@
+{
+  "name": "baran-kocer-eklentileri",
+  "description": "Baran Koçer'in Türkçe veri eklentileri",
+  "owner": {
+    "name": "Baran Koçer"
+  },
+  "plugins": [
+    {
+      "name": "veri-asistani",
+      "source": "./veri-asistani",
+      "description": "Türkçe veri analizi yardımcısı"
+    }
+  ]
+}
